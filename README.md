@@ -66,7 +66,7 @@ Carla_HD_Map_generation/
 ```bash
 # Clone the repository with the ros-carla-msgs submodule
 git clone --recurse-submodules https://github.com/waxier137/Carla_HD_Map_Generation.git
-cd Carla_HD_Map_generation
+cd Carla_HD_Map_Generation
 
 # Install Python dependencies
 pip install -r requirements.txt
