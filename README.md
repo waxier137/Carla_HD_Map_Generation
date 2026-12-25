@@ -41,7 +41,7 @@ Offline map generation is decoupled from real-time navigation via `--mode collec
 ### Project Structure
 
 ```text
-Carla-HD-Map-generation/
+Carla_HD_Map_generation/
 ├── data_and_visuals/          # Recorded .mcap bags, PCDs, Lanelet2 .osm maps, geo-origin JSON, and overlays
 ├── map_generation_pipeline/   # CARLA bridge (01), point cloud processor (02), and Lanelet2 generator (03)
 ├── ros2_navigaation_stack/    # Real-time ROS 2 nodes: global planner, state estimator, and Pure Pursuit controller
@@ -66,7 +66,7 @@ Carla-HD-Map-generation/
 ```bash
 # Clone the repository with the ros-carla-msgs submodule
 git clone --recurse-submodules https://github.com/waxier137/Carla_HD_Map_Generation.git
-cd Carla-HD-Map-generation
+cd Carla_HD_Map_generation
 
 # Install Python dependencies
 pip install -r requirements.txt
